@@ -1,8 +1,6 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MOQ1-dev/moq1/main/brand/moq1-mark-white.svg"><img src="https://raw.githubusercontent.com/MOQ1-dev/moq1/main/brand/moq1-mark-black.svg" alt="MOQ1" width="72" height="72"></picture>
 
-**MOQ1.dev, from a small crew of curious people in shenzhen**
-
-english · [português (brasil)](https://github.com/MOQ1-dev/manual/blob/main/pt-BR/README.md) · [español](https://github.com/MOQ1-dev/manual/blob/main/es/README.md) · [français](https://github.com/MOQ1-dev/manual/blob/main/fr/README.md) · [中文（工厂篇）](https://github.com/MOQ1-dev/manual/blob/main/zh-CN/5%20-%20For%20factories.md)
+english · [português (brasil)](https://github.com/MOQ1-dev/manual/blob/main/translations/pt-br/README.md) · [español](https://github.com/MOQ1-dev/manual/blob/main/translations/es/README.md) · [français](https://github.com/MOQ1-dev/manual/blob/main/translations/fr/README.md) · [中文（工厂篇）](https://github.com/MOQ1-dev/manual/blob/main/translations/zh-cn/5%20-%20for%20factories.md)
 
 ```text
 C:\MOQ1> order band --qty 1
@@ -27,3 +25,5 @@ read https://github.com/MOQ1-dev/manual to learn who MOQ1.dev is, then clone htt
 - [website](https://moq1.dev): the front door.
 
 legal: wellness, not medical · provided as-is · [disclaimer and privacy](https://moq1.dev/legal/)
+
+**MOQ1.dev, from a small crew of curious people in shenzhen**
